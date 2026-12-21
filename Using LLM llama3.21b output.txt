@@ -1,0 +1,126 @@
+Using LLM: llama3.2:1b
+
+QUESTION: What is the maximum limit for purchasing goods without quotation under GFR?
+ANSWER: According to Rule 154, the maximum limit for purchasing goods without quotation is Rs. 50,000.
+CITATIONS: ['Rule 154', 'Rule 155', 'Rule 149']
+SIMILARITY: 0.759
+Using LLM: llama3.2:1b
+
+QUESTION: What must be done to hard drives before disposing of obsolete IT hardware?
+ANSWER: According to Rule 196, hard drives and SSDs must be physically degaussed or shredded prior to handover to ensure zero data leakage.
+CITATIONS: ['Rule 196', 'Section 4.0', 'Section 2.4']
+SIMILARITY: 0.77
+Using LLM: llama3.2:1b
+
+QUESTION: When is a Class-3 DSC mandatory?
+ANSWER: According to Section 1.1 of the eoffice_sop_manual.txt, a Class-3 Digital Signature Certificate (DSC) is mandatory for all electronic files (e-Files) moved for financial approval above Rs. 25,000.
+CITATIONS: ['Section 1.1', 'Section 4.0', 'Rule 196']
+SIMILARITY: 0.65
+Using LLM: llama3.2:1b
+
+QUESTION: What is calual leave rule?
+ANSWER: This information is not available in the provided circulars.
+CITATIONS: ['Rule 196', 'Section 4.0', 'Rule 154']
+SIMILARITY: 0.536
+Using LLM: llama3.2:1b
+
+QUESTION: How long should physical Dak be retained?
+ANSWER: According to Section 4.0 - eoffice_sop_manual.txt, once a physical letter (Dak) is scanned at 200 DPI in PDF/A format, diarized in the e-Office Receipt module, and verified by the Central Registry Unit (CRU), the physical copy shall be retained in the CRU guard file for 6 months.
+CITATIONS: ['Section 4.0', 'Section 2.4', 'Section 1.1']
+SIMILARITY: 0.75
+Using LLM: llama3.2:1b
+
+QUESTION: What is the interest rate on GPF loans?What is the maximum amount that can be sanctioned under the Local Purchase Committee procedure as per GFR?
+ANSWER: This information is not available in the provided circulars.
+CITATIONS: ['Rule 155', 'Rule 149', 'Rule 210']
+SIMILARITY: 0.617
+Using LLM: llama3.2:1b
+
+QUESTION: What is the procedure for declaring government equipment as obsolete or unserviceable?
+ANSWER: According to Rule 196, unserviceable or obsolete IT hardware (desktops, laptops, printers, and servers) must be certified by a Technical Condemnation Committee before disposal.
+CITATIONS: ['Rule 196', 'Rule 149', 'Rule 210']
+SIMILARITY: 0.754
+Using LLM: llama3.2:1b
+
+QUESTION: How many days of Earned Leave can a Central Government employee accumulate?
+ANSWER: This information is not available in the provided circulars.
+CITATIONS: ['Section 2.4', 'Section 4.0', 'Rule 210']
+SIMILARITY: 0.632
+Using LLM: llama3.2:1b
+
+QUESTION: What is the time limit for submission of a TA/DA claim after completion of an official tour?
+ANSWER: This information is not available in the provided circulars.
+CITATIONS: ['Section 2.4', 'Section 4.0', 'Section 1.1']
+SIMILARITY: 0.68
+Using LLM: llama3.2:1b
+
+QUESTION: What is the prescribed procedure for handling confidential and secret government documents?
+ANSWER: This information is not available in the provided circulars.
+CITATIONS: ['Section 4.0', 'Section 1.1', 'Section 2.4']
+SIMILARITY: 0.637
+Using LLM: llama3.2:1b
+
+QUESTION: What is the procedure for obtaining administrative approval and expenditure sanction for government purchases?
+ANSWER: This information is not available in the provided circulars.
+CITATIONS: ['Rule 149', 'Rule 155', 'Section 1.1']
+SIMILARITY: 0.631
+Using LLM: llama3.2:1b
+
+QUESTION: How many days of Casual Leave can a Central Government employee avail in a calendar year?
+ANSWER: This information is not available in the provided circulars.
+CITATIONS: ['Section 2.4', 'Rule 210', 'Section 4.0']
+SIMILARITY: 0.619
+Using LLM: llama3.2:1b
+
+QUESTION: What is the procedure for maintaining and updating the Service Book of a government employee?
+ANSWER: This information is not available in the provided circulars.
+CITATIONS: ['Section 2.4', 'Section 4.0', 'Rule 196']
+SIMILARITY: 0.616
+Using LLM: llama3.2:1b
+
+QUESTION: How long should government office records be preserved before weeding out or destruction?
+ANSWER: This information is not available in the provided circulars.
+CITATIONS: ['Section 4.0', 'Section 2.4', 'Rule 196']
+SIMILARITY: 0.648
+Using LLM: llama3.2:1b
+
+QUESTION: What is the procedure for reporting the loss of government property or official documents?
+ANSWER: This information is not available in the provided circulars.
+CITATIONS: ['Section 4.0', 'Rule 196', 'Section 2.4']
+SIMILARITY: 0.636
+Using LLM: llama3.2:1b
+
+QUESTION: What is the maximum limit for purchasing goods without quotation under GFR?
+ANSWER: According to Rule 154, the maximum limit for purchasing goods without quotation is Rs. 50,000.
+CITATIONS: ['Rule 154', 'Rule 155', 'Rule 149']
+SIMILARITY: 0.759
+Using LLM: llama3.2:1b
+
+QUESTION: What must be done to hard drives before disposing of obsolete IT hardware?
+ANSWER: According to Rule 196, hard drives and SSDs must be physically degaussed or shredded prior to handover to ensure zero data leakage.
+CITATIONS: ['Rule 196', 'Section 4.0', 'Section 2.4']
+SIMILARITY: 0.77
+Using LLM: llama3.2:1b
+
+QUESTION: When is a Class-3 DSC mandatory?
+ANSWER: According to Section 1.1 of the eoffice_sop_manual.txt, a Class-3 Digital Signature Certificate (DSC) is mandatory for all electronic files (e-Files) moved for financial approval above Rs. 25,000.
+CITATIONS: ['Section 1.1', 'Section 4.0', 'Rule 196']
+SIMILARITY: 0.65
+Using LLM: llama3.2:1b
+
+QUESTION: What is the Casual Leave rule?
+ANSWER: This information is not available in the provided circulars.
+CITATIONS: ['Section 2.4', 'Section 4.0', 'Rule 210']
+SIMILARITY: 0.566
+Using LLM: llama3.2:1b
+
+QUESTION: How long should physical Dak be retained?
+ANSWER: According to Section 4.0 - eoffice_sop_manual.txt, once a physical letter (Dak) is scanned at 200 DPI in PDF/A format, diarized in the e-Office Receipt module, and verified by the Central Registry Unit (CRU), the physical copy shall be retained in the CRU guard file for 6 months.
+CITATIONS: ['Section 4.0', 'Section 2.4', 'Section 1.1']
+SIMILARITY: 0.75
+Using LLM: llama3.2:1b
+
+QUESTION: What is the interest rate on GPF loans?
+ANSWER: This information is not available in the provided circulars.
+CITATIONS: ['Rule 155', 'Section 1.1', 'Rule 149']
+SIMILARITY: 0.461

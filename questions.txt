@@ -1,0 +1,24 @@
+questions = [
+    "What is the maximum limit for purchasing goods without quotation under GFR?",
+    "What must be done to hard drives before disposing of obsolete IT hardware?",
+    "When is a Class-3 DSC mandatory?",
+    "What is calual leave rule?",
+    "How long should physical Dak be retained?",
+    "What is the interest rate on GPF loans?"
+
+  "What is the maximum amount that can be sanctioned under the Local Purchase Committee procedure as per GFR?",
+  "What is the procedure for declaring government equipment as obsolete or unserviceable?",
+  "How many days of Earned Leave can a Central Government employee accumulate?",
+  "What is the time limit for submission of a TA/DA claim after completion of an official tour?",
+  "What is the prescribed procedure for handling confidential and secret government documents?",
+  "What is the procedure for obtaining administrative approval and expenditure sanction for government purchases?",
+  "How many days of Casual Leave can a Central Government employee avail in a calendar year?",
+  "What is the procedure for maintaining and updating the Service Book of a government employee?",
+  "How long should government office records be preserved before weeding out or destruction?",
+  "What is the procedure for reporting the loss of government property or official documents?",
+  "What is the maximum limit for purchasing goods without quotation under GFR?",
+  "What must be done to hard drives before disposing of obsolete IT hardware?",
+  "When is a Class-3 DSC mandatory?",
+  "What is the Casual Leave rule?",
+  "How long should physical Dak be retained?",
+  "What is the interest rate on GPF loans?"
